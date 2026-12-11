@@ -1,0 +1,15 @@
+spacy
+scikit-learn
+nltk
+pandas
+numpy
+matplotlib
+seaborn
+wordcloud
+plotly
+gensim
+transformers
+torch
+requests
+beautifulsoup4
+networkx
